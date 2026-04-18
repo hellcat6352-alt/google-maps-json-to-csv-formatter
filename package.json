@@ -1,0 +1,19 @@
+{
+  "name": "google-maps-json-to-csv-formatter",
+  "version": "1.0.0",
+  "description": "A lightweight utility to format extracted local business directory JSON data into CRM-ready CSV files.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "google maps",
+    "scraper",
+    "lead generation",
+    "csv",
+    "json to csv",
+    "b2b data"
+  ],
+  "author": "UseMapMiner",
+  "license": "MIT"
+}
